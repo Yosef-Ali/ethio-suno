@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background: linear-gradient(135deg, #0a0a0f 0%, #12121a 50%, #0a0a0f 100%);
+  min-height: 100vh;
+}
+
+.ethiopian-glow {
+  box-shadow: 0 0 20px rgba(7, 137, 48, 0.3), 0 0 40px rgba(252, 221, 9, 0.1);
+}
