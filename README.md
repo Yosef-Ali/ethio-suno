@@ -1,8 +1,12 @@
-# 🇪🇹 Ethio-Suno: Ethiopian AI Music Generator
+# Ethio-Suno — Ethiopian AI Music Generator
 
 ![Ethio-Suno Screenshot](screenshot.png)
 
-An AI-powered music generation application designed to create authentic Ethiopian music, featuring traditional scales (Qenet), legendary artist styles, and classic band sounds from the Golden Era.
+> AI-powered music generation for Ethiopian scales, legendary artist styles, and Golden Era band sounds.
+
+**Live Demo:** *[Coming soon — deploy to Vercel]*
+
+**Tech Stack:** Next.js 14 · React · TypeScript · Tailwind CSS · Zustand · Replicate API (MusicGen) · Gemini AI
 
 ## 🎵 Features
 
